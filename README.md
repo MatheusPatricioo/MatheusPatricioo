@@ -15,12 +15,6 @@
  </div>
 <br>
 
-<div
-  <hr>  
-  
-  [![trophy](https://github-profile-trophy.vercel.app/?username=MatheusPatricioo&theme=dracula)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
 <div align="rightr">
     <br>
   <a href="https://skillicons.dev">

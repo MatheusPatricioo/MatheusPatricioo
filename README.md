@@ -6,10 +6,6 @@
 
 Belo Horizonte, Brazil · Computer Engineering @ CEFET-MG
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-patricio-ab77031b6)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/MatheusPatricioo)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:matheuspatricio.aspx@gmail.com)
-
 </div>
 
 ---
@@ -45,16 +41,11 @@ Back-end developer focused on PHP/Laravel and Python, building scalable systems 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## Featured Projects
+## Featured project
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [capivara-ia](https://github.com/MatheusPatricioo/capivara-ia) | Autonomous AI capybara: LLM agent with tool calling, RAG and memory living in a Godot 3D world | Python · Godot · MCP |
-| [WordVault-API](https://github.com/MatheusPatricioo/WordVault-API) | REST API for vocabulary and word storage, with authentication and tests | PHP · Laravel |
-| [backend-challenge](https://github.com/MatheusPatricioo/backend-challenge) | Back-end challenge solution: REST API with authentication, validation and tests | PHP · Slim |
-| [order-platform](https://github.com/MatheusPatricioo/order-platform) | Order management platform: REST API, orders and payments | PHP · Laravel |
-| [projeto_redeSocial](https://github.com/MatheusPatricioo/projeto_redeSocial) | Social network: posts, profiles and interactions | PHP |
-| [eng-soft1](https://github.com/MatheusPatricioo/eng-soft1) | Software engineering coursework: requirements, modeling and project practices | Docs · Modeling |
+### 🦫 [capivara-ia](https://github.com/MatheusPatricioo/capivara-ia) — Autonomous AI Capybara
+
+An LLM agent with tool calling, RAG and memory, living in a Godot 3D world — it researches, draws and solves problems on its own. Python brain, MCP tools, evals and observability.
 
 ## Stats
 

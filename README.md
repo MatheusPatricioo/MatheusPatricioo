@@ -31,7 +31,12 @@ Back-end developer focused on PHP/Laravel and Python, building scalable systems 
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+
+**Testing**
+![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=flat&logo=phpunit&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 
 **DevOps & Tools**
 
@@ -40,17 +45,16 @@ Back-end developer focused on PHP/Laravel and Python, building scalable systems 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat&logo=opentelemetry&logoColor=white)
+
+**AI & Game Dev**
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white)
 
 ## Featured project
 
 ### 🦫 [capivara-ia](https://github.com/MatheusPatricioo/capivara-ia) — Autonomous AI Capybara
 
 An LLM agent with tool calling, RAG and memory, living in a Godot 3D world — it researches, draws and solves problems on its own. Python brain, MCP tools, evals and observability.
-
-## Stats
-
-![Matheus's GitHub stats](https://github-readme-stats.vercel.app/api?username=MatheusPatricioo&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusPatricioo&layout=compact&theme=dark&hide_border=true)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusPatricioo/MatheusPatricioo/output/github-contribution-grid-snake-dark.svg">

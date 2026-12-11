@@ -16,7 +16,7 @@ Back-end developer focused on PHP/Laravel and Python, building scalable systems 
 
 - 🔭 Currently building an autonomous AI agent — a capybara that lives in a Godot 3D world ([capivara-ia](https://github.com/MatheusPatricioo/capivara-ia))
 - 💼 Open to back-end and AI engineering roles
-- 🎓 Computer Engineering @ CEFET-MG — graduating in 2027
+- 🎓 Computer Engineering @ CEFET-MG
 
 ## Stack
 

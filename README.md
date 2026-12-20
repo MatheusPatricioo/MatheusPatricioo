@@ -61,3 +61,4 @@ An LLM agent with tool calling, RAG and memory, living in a Godot 3D world — i
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MatheusPatricioo/MatheusPatricioo/output/github-contribution-grid-snake.svg">
   <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/MatheusPatricioo/MatheusPatricioo/output/github-contribution-grid-snake.svg">
 </picture>
+.
